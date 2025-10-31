@@ -1,5 +1,5 @@
 [project]
-name = "google-news-trends-mcp"
+name = "iflow-mcp_google-news-trends-mcp"
 version = "0.2.6"
 description = "An MCP server to access RSS feeds of Google News and Google Trends"
 readme = "README.md"
